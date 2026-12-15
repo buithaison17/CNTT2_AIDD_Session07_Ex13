@@ -1,0 +1,11 @@
+ĐẠT  AC3 chính mình (400, {'error': 'Không thể chuyển cho chính mình'})
+ĐẠT  AC4 tên lạ (400, {'error': 'Người nhận không hợp lệ'})
+ĐẠT  AC7 không tồn tại (404, {'error': 'Không tìm thấy'})
+ĐẠT  AC7 không phải chủ (403, {'error': 'Chỉ chủ lịch được chuyển'})
+ĐẠT  AC5 trùng giờ (409, {'error': 'Hà đã có lịch “Phỏng vấn” lúc 13:30–14:30'})
+ĐẠT  AC10 kề giờ (200, {'ok': True})
+ĐẠT  AC1 dòng mới của Hà (8, 'Hà', None, 'Nam')
+ĐẠT  AC8 dòng cũ còn (1, 'Nam', '2026-12-15T02:26:08.930Z', None)
+ĐẠT  AC7 đã chuyển rồi (404, {'error': 'Không tìm thấy'})
+ĐẠT  AC6 đúng giờ bắt đầu (409, {'error': 'Lịch đã bắt đầu, không chuyển được'})
+Số lỗi: 0

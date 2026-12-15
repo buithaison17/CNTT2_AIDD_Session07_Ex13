@@ -1,0 +1,6 @@
+Trước sửa:
+Tab cũ: thẻ còn 1 | báo: ['Không tìm thấy']
+Hiện "Nhận từ Hà": 1
+Sau sửa:
+Tab cũ: thẻ còn 0 | báo: ['Lịch này đã bị hủy hoặc đã chuyển. Đã bỏ khỏi danh sách.']
+Hiện "Nhận từ Hà": 1

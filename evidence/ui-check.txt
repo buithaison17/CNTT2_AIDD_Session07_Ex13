@@ -1,0 +1,10 @@
+Nháp hộp hỏi: Chuyển cho ai?
+Nháp sau khi gõ "abc xyz": (1, 1, 'abc xyz', 'Họp nhóm tuần', '2026-12-14', '09:00', '10:00', None)
+AC3 lựa chọn: ['Chọn đồng nghiệp', 'Hà', 'Lan', 'Minh']
+AC2 dữ liệu không đổi: True | thẻ còn: 1
+AC5 lời báo: Hà đã có lịch “Phỏng vấn” lúc 13:30–14:30 | dữ liệu không đổi: True
+AC1 thẻ còn: 0 | Đã chuyển lịch cho Hà
+AC1/AC8 các dòng Họp nhóm tuần: [(1, 1, 'Nam', 'Họp nhóm tuần', '2026-12-14', '09:00', '10:00', '2026-12-15T02:28:25.594Z', None), (5, 1, 'Hà', 'Họp nhóm tuần', '2026-12-14', '09:00', '10:00', None, 'Nam')]
+Cuộn ngang ở 375px: False
+AC6 số nút Chuyển lịch trên lịch đang diễn ra: 0
+Lỗi JS: []

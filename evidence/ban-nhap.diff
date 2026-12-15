@@ -1,0 +1,33 @@
+diff --git a/../w/starter-booking-app/server/index.js b/server/index.js
+index 494f136..a177f1a 100644
+--- a/../w/starter-booking-app/server/index.js
++++ b/server/index.js
+@@ -110,5 +110,11 @@ createServer(async (request, response) => {
+     const booking = db.prepare(`${BOOKING_SELECT} WHERE b.id = ?`).get(newId);
+     return send(response, 200, {ok: true, booking});
+   }
++  const t = url.pathname.match(/^\/api\/bookings\/(\d+)\/transfer$/);
++  if (request.method === 'PATCH' && t) {
++    const {to} = await readJson(request);
++    db.prepare('UPDATE bookings SET owner = ? WHERE id = ?').run(to, Number(t[1]));
++    return send(response, 200, {ok: true});
++  }
+   return send(response, 404, {error: 'Không tìm thấy'});
+ }).listen(5191, () => console.log('API: http://localhost:5191'));
+diff --git a/../w/starter-booking-app/src/MyBookings.jsx b/src/MyBookings.jsx
+index f45f36f..6c6f78b 100644
+--- a/../w/starter-booking-app/src/MyBookings.jsx
++++ b/src/MyBookings.jsx
+@@ -173,6 +173,12 @@ export default function MyBookings({onBookRoom}) {
+                           >
+                             Đổi giờ
+                           </button>
++                          <button type="button" className="btn-secondary" onClick={async () => {
++                            const to = window.prompt('Chuyển cho ai?');
++                            if (!to) return;
++                            await fetch(`/api/bookings/${booking.id}/transfer`, {method: 'PATCH', body: JSON.stringify({to})});
++                            setBookings((prev) => prev.filter((i) => i.id !== booking.id));
++                          }}>Chuyển</button>
+                           <button
+                             type="button"
+                             className="btn-secondary"

@@ -1,0 +1,3 @@
+ĐẠT  GET có transferredFrom và transferable {'id': 4, 'roomId': 3, 'roomName': 'Phòng Mai', 'owner': 'Hà', 'title': 'Demo cho khách', 'date': '2026-12-15', 'startTime': '14:00', 'endTime': '15:30', 'transferredFrom': 'Nam', 'transferable': True}
+ĐẠT  AC9 đổi giờ giữ người chuyển (200, {'ok': True, 'booking': {'id': 5, 'roomId': 3, 'roomName': 'Phòng Mai', 'owner': 'Hà', 'title': 'Demo cho khách', 'date': '2026-12-15', 'startTime': '16:00', 'endTime': '17:00', 'transferredFrom': 'Nam', 'transferable': True}})
+Số lỗi: 0
